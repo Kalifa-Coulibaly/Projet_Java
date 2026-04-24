@@ -1,0 +1,178 @@
+/* =====================================================
+   MODAL.CSS — Design premium pour les dialogues
+   ===================================================== */
+
+* { -fx-font-family: "Segoe UI", sans-serif; }
+
+/* ─── DIALOG PANE ─── */
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-padding: 0;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 30, 0, 0, 8);
+}
+
+.dialog-pane > .content {
+    -fx-padding: 0;
+}
+
+.dialog-pane > .button-bar {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 16 24;
+}
+
+/* ─── HEADER MODALE ─── */
+.modal-header {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-padding: 20 28 20 28;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.modal-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.modal-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(255,255,255,0.75);
+}
+
+/* ─── FORM SECTION ─── */
+.form-section {
+    -fx-background-color: white;
+    -fx-padding: 28 28 20 28;
+    -fx-spacing: 18;
+}
+
+.form-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+    -fx-padding: 0 0 4 0;
+}
+
+.form-input {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.form-input:focused {
+    -fx-border-color: #3b82f6;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.15), 6, 0, 0, 0);
+}
+
+.form-textarea {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.form-textarea:focused {
+    -fx-border-color: #3b82f6;
+    -fx-background-color: white;
+}
+
+.form-combo {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 4 10;
+    -fx-font-size: 14px;
+}
+
+.form-combo:focused {
+    -fx-border-color: #3b82f6;
+}
+
+.form-combo .list-view {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 10, 0, 0, 4);
+}
+
+/* ─── BOUTONS ─── */
+.btn-save {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 10 28;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.btn-save:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.btn-cancel {
+    -fx-background-color: white;
+    -fx-text-fill: #64748b;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 10 24;
+    -fx-cursor: hand;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+.btn-cancel:hover {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #334155;
+}
+
+/* ─── DIALOG BUTTONS (override JavaFX defaults) ─── */
+.button-bar .button:default {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8;
+    -fx-padding: 9 24;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.button-bar .button:default:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.button-bar .button:cancel-button {
+    -fx-background-color: white;
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8;
+    -fx-padding: 9 20;
+    -fx-cursor: hand;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+.button-bar .button:cancel-button:hover {
+    -fx-background-color: #f1f5f9;
+}

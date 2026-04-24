@@ -1,0 +1,44 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.button-primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+}
+
+.button-primary:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.link-label {
+    -fx-text-fill: #2563eb;
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+/* =========================================
+   SIDEBAR HAMBURGER MENU - BLUE THEME
+   ========================================= */
+.sidebar-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255,255,255,0.88);
+    -fx-alignment: BASELINE_LEFT;
+    -fx-font-size: 14px;
+    -fx-padding: 11 15 11 15;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.sidebar-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.15);
+    -fx-text-fill: white;
+}
+
+.sidebar-btn:pressed {
+    -fx-background-color: rgba(255,255,255,0.25);
+}
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gestion.formation.controllers.GroupesController"
+      spacing="24" style="-fx-background-color: #f8fafc;">
+    
+    <padding><Insets top="32" right="48" bottom="32" left="48"/></padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <VBox spacing="4">
+            <Label text="Gestion des Groupes" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #0f172a;"/>
+            <Label fx:id="lblCount" text="0 groupe(s)" style="-fx-font-size: 14px; -fx-text-fill: #64748b;"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Rafraîchir" onAction="#loadData" 
+                style="-fx-background-color: white; -fx-border-color: #e2e8f0; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 16; -fx-text-fill: #64748b; -fx-cursor: hand;"/>
+        <Button text="+ Nouveau Groupe" onAction="#handleAjouterModal" 
+                style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20; -fx-background-radius: 8; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.3), 10, 0, 0, 4);"/>
+    </HBox>
+
+    <!-- Table -->
+    <VBox VBox.vgrow="ALWAYS" style="-fx-background-color: white; -fx-background-radius: 16; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 15, 0, 0, 4);">
+        <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+        <TableView fx:id="tableView" VBox.vgrow="ALWAYS"
+                   style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-selection-bar: #eff6ff; -fx-selection-bar-non-focused: #f8fafc;">
+            <columns>
+                <TableColumn text="ID" prefWidth="60" style="-fx-alignment: CENTER-LEFT; -fx-text-fill: #64748b;">
+                    <cellValueFactory><PropertyValueFactory property="id"/></cellValueFactory>
+                </TableColumn>
+                <TableColumn text="Nom du Groupe" prefWidth="250" style="-fx-alignment: CENTER-LEFT; -fx-font-weight: bold; -fx-text-fill: #1e293b;">
+                    <cellValueFactory><PropertyValueFactory property="nom"/></cellValueFactory>
+                </TableColumn>
+                <TableColumn text="ID Session" prefWidth="200" style="-fx-alignment: CENTER-LEFT; -fx-text-fill: #64748b;">
+                    <cellValueFactory><PropertyValueFactory property="sessionId"/></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colActions" text="Actions" prefWidth="150" style="-fx-alignment: CENTER;"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </VBox>
+</VBox>

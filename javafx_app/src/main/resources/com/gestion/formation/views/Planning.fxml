@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox stylesheets="@../css/apprenants.css" styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gestion.formation.controllers.PlanningController">
+    <padding>
+        <Insets top="30" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <!-- Header Section -->
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <VBox VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS">
+            <Label text="Planning Hebdomadaire" styleClass="page-title"/>
+            <Label text="Vue Agenda des séances" styleClass="page-subtitle"/>
+        </VBox>
+        <Button text="Actualiser" style="-fx-background-color: white; -fx-border-color: #cbd5e1; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 16; -fx-text-fill: #475569; -fx-cursor: hand;" onAction="#loadData"/>
+    </HBox>
+
+    <Region prefHeight="25" />
+
+    <!-- Calendrier Semaine -->
+    <ScrollPane VBox.vgrow="ALWAYS" fitToWidth="true" fitToHeight="true" style="-fx-background: transparent; -fx-background-color: transparent; -fx-border-color: transparent;">
+        <content>
+            <HBox fx:id="weekContainer" spacing="16" alignment="TOP_CENTER" />
+        </content>
+    </ScrollPane>
+</VBox>

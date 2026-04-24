@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox stylesheets="@../css/apprenants.css" styleClass="root-pane"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gestion.formation.controllers.SeancesController">
+    <padding>
+        <Insets top="30" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <VBox VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS">
+            <Label text="Séances de Cours" styleClass="page-title"/>
+            <Label fx:id="lblCount" text="0 séance(s)" styleClass="page-subtitle"/>
+        </VBox>
+        <Button fx:id="btnAjouter" text="+ Nouvelle séance" styleClass="btn-primary" onAction="#handleAjouterModal"/>
+    </HBox>
+
+    <Region prefHeight="20"/>
+
+    <!-- Cards Container -->
+    <ScrollPane VBox.vgrow="ALWAYS" fitToWidth="true" style="-fx-background-color: transparent; -fx-background: transparent;">
+        <content>
+            <FlowPane fx:id="cardsPane" hgap="18" vgap="18" style="-fx-background-color: transparent;">
+                <padding><Insets top="4" right="4" bottom="4" left="4"/></padding>
+            </FlowPane>
+        </content>
+    </ScrollPane>
+</VBox>

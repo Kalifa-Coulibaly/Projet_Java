@@ -1,0 +1,161 @@
+/* =====================================================
+   AUTH.CSS — Login & Register Premium Design
+   Blue Theme #3b82f6
+   ===================================================== */
+
+/* ── LEFT PANEL ── */
+.auth-left-panel {
+    -fx-background-color: linear-gradient(to bottom right, #1d4ed8, #3b82f6, #60a5fa);
+    -fx-min-width: 420px;
+}
+
+.deco-circle-lg {
+    -fx-fill: rgba(255, 255, 255, 0.08);
+    -fx-stroke: rgba(255, 255, 255, 0.12);
+    -fx-stroke-width: 2;
+}
+
+.deco-circle-sm {
+    -fx-fill: rgba(255, 255, 255, 0.06);
+    -fx-stroke: rgba(255, 255, 255, 0.10);
+    -fx-stroke-width: 2;
+}
+
+.logo-bg {
+    -fx-fill: rgba(255, 255, 255, 0.20);
+}
+
+.brand-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.brand-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(255, 255, 255, 0.80);
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.feature-check {
+    -fx-font-size: 16px;
+    -fx-text-fill: #bfdbfe;
+    -fx-font-weight: bold;
+}
+
+.feature-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* ── RIGHT PANEL ── */
+.auth-right-panel {
+    -fx-background-color: #ffffff;
+}
+
+.form-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.form-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #64748b;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* ── FORM FIELDS ── */
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.input-container {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 4 14 4 14;
+    -fx-min-height: 48px;
+}
+
+.input-container:focused-within {
+    -fx-border-color: #3b82f6;
+    -fx-background-color: #eff6ff;
+}
+
+.input-icon {
+    -fx-font-size: 16px;
+    -fx-text-fill: #94a3b8;
+    -fx-padding: 0 4 0 0;
+}
+
+.auth-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-padding: 6 0;
+}
+
+.auth-field:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* ── PRIMARY BUTTON ── */
+.auth-btn-primary {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.40), 12, 0, 0, 4);
+}
+
+.auth-btn-primary:hover {
+    -fx-background-color: linear-gradient(to right, #1d4ed8, #2563eb);
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.55), 18, 0, 0, 6);
+}
+
+.auth-btn-primary:pressed {
+    -fx-background-color: #1d4ed8;
+    -fx-effect: none;
+}
+
+/* ── DIVIDER ── */
+.divider-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #94a3b8;
+}
+
+/* ── LINK ── */
+.auth-link-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.auth-link-action {
+    -fx-font-size: 13px;
+    -fx-text-fill: #3b82f6;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-underline: true;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.auth-link-action:hover {
+    -fx-text-fill: #1d4ed8;
+}

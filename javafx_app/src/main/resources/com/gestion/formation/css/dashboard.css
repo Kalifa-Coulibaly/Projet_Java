@@ -1,0 +1,268 @@
+/* =====================================================
+   DASHBOARD.CSS — Blue Sidebar + Home Content
+   ===================================================== */
+
+* {
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* ─── TOP BAR ─── */
+.topbar-blue {
+    -fx-background-color: #3b82f6;
+}
+
+.topbar-brand {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.topbar-user-lbl {
+    -fx-font-size: 13px;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+}
+
+.avatar {
+    -fx-background-color: white;
+    -fx-background-radius: 50%;
+    -fx-min-width: 34px;
+    -fx-max-width: 34px;
+    -fx-min-height: 34px;
+    -fx-max-height: 34px;
+}
+
+.avatar-lbl {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3b82f6;
+}
+
+/* ─── HAMBURGER ─── */
+.ham-btn {
+    -fx-background-color: transparent;
+    -fx-padding: 14 18;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.ham-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+}
+
+.ham-btn:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+}
+
+.ham-bar {
+    -fx-background-color: white;
+    -fx-min-width: 21px;
+    -fx-max-width: 21px;
+    -fx-min-height: 2px;
+    -fx-max-height: 2px;
+    -fx-background-radius: 2;
+}
+
+/* ─── SIDEBAR bleue ─── */
+.sidebar-blue {
+    -fx-background-color: #3b82f6;
+    -fx-min-width: 0;
+}
+
+.sb-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.90);
+    -fx-font-size: 14px;
+    -fx-alignment: BASELINE_LEFT;
+    -fx-padding: 11 16;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.sb-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-text-fill: white;
+}
+
+.sb-btn:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.28);
+}
+
+.sb-sep {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-padding: 4 0;
+}
+
+.sb-logout {
+    -fx-background-color: transparent;
+    -fx-text-fill: #fca5a5;
+    -fx-font-size: 14px;
+    -fx-alignment: BASELINE_LEFT;
+    -fx-padding: 11 16;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.sb-logout:hover {
+    -fx-background-color: rgba(239, 68, 68, 0.18);
+    -fx-text-fill: #fecaca;
+}
+
+/* ─── CONTENT AREA ─── */
+.content-area {
+    -fx-background-color: #f1f5f9;
+}
+
+/* ─── DASHBOARD HOME ─── */
+.dashboard-root {
+    -fx-background-color: #f1f5f9;
+    -fx-border-color: transparent;
+}
+
+.dashboard-root>.viewport {
+    -fx-background-color: #f1f5f9;
+}
+
+.dashboard-container {
+    -fx-background-color: #f1f5f9;
+}
+
+/* ─── STAT CARDS ─── */
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 20 24;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+    -fx-min-height: 90;
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 16;
+}
+
+.stat-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #94a3b8;
+    -fx-letter-spacing: 0.5px;
+}
+
+.stat-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.stat-icon-wrapper {
+    -fx-background-radius: 10;
+    -fx-min-width: 52px;
+    -fx-max-width: 52px;
+    -fx-min-height: 52px;
+    -fx-max-height: 52px;
+    -fx-alignment: CENTER;
+}
+
+/* ─── LISTE INSCRIPTIONS ─── */
+.list-container {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+.list-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.inscription-row {
+    -fx-padding: 10 0;
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.inscription-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.inscription-formation {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+.badge-confirmed {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-padding: 4 14;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.badge-pending {
+    -fx-background-color: #f59e0b;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-padding: 4 14;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.badge-cancelled {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-padding: 4 14;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* ─── GRAPHIQUES ─── */
+.chart-container {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+.chart-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+    -fx-padding: 0 0 12 0;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-background {
+    -fx-background-color: transparent;
+}
+
+.bar-chart .data0.chart-bar {
+    -fx-bar-fill: #3b82f6;
+}
+
+.bar-chart .data1.chart-bar {
+    -fx-bar-fill: #10b981;
+}
+
+.bar-chart .data2.chart-bar {
+    -fx-bar-fill: #f59e0b;
+}
+
+.bar-chart .data3.chart-bar {
+    -fx-bar-fill: #8b5cf6;
+}
+
+.axis {
+    -fx-tick-label-font-size: 11px;
+}
+
+.axis-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #64748b;
+}

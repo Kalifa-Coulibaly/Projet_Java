@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<HBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gestion.formation.controllers.LoginController"
+      stylesheets="@../css/auth.css"
+      prefWidth="960" prefHeight="620">
+
+    <!-- ========== LEFT PANEL (Brand / Decoration) ========== -->
+    <StackPane styleClass="auth-left-panel" HBox.hgrow="ALWAYS">
+        <!-- Background shapes -->
+        <Circle styleClass="deco-circle-lg" radius="220" translateX="-80" translateY="-100"/>
+        <Circle styleClass="deco-circle-sm" radius="130" translateX="100" translateY="140"/>
+
+        <!-- Brand content -->
+        <VBox alignment="CENTER" spacing="22">
+            <!-- Logo icon (graduation cap SVG shape) -->
+            <StackPane styleClass="logo-container" alignment="CENTER">
+                <Circle styleClass="logo-bg" radius="55"/>
+                <Text text="🎓" style="-fx-font-size: 52px;"/>
+            </StackPane>
+
+            <VBox alignment="CENTER" spacing="8">
+                <Label text="Gestion Formation" styleClass="brand-title"/>
+                <Label text="Centre de Formation Professionnelle" styleClass="brand-subtitle"/>
+            </VBox>
+
+            <!-- Feature pills -->
+            <VBox alignment="CENTER" spacing="12" style="-fx-padding: 20 0 0 0;">
+                <HBox alignment="CENTER" spacing="12">
+                    <Label text="✓" styleClass="feature-check"/>
+                    <Label text="Gestion complète des apprenants" styleClass="feature-text"/>
+                </HBox>
+                <HBox alignment="CENTER" spacing="12">
+                    <Label text="✓" styleClass="feature-check"/>
+                    <Label text="Suivi des formations en temps réel" styleClass="feature-text"/>
+                </HBox>
+                <HBox alignment="CENTER" spacing="12">
+                    <Label text="✓" styleClass="feature-check"/>
+                    <Label text="Tableaux de bord analytiques" styleClass="feature-text"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </StackPane>
+
+    <!-- ========== RIGHT PANEL (Login Form) ========== -->
+    <VBox alignment="CENTER" spacing="0" styleClass="auth-right-panel" prefWidth="420" HBox.hgrow="NEVER">
+        <padding><Insets top="50" right="50" bottom="50" left="50"/></padding>
+
+        <!-- Header -->
+        <VBox alignment="CENTER_LEFT" spacing="6" style="-fx-padding: 0 0 32 0;">
+            <Label text="Bienvenue 👋" styleClass="form-title"/>
+            <Label text="Connectez-vous à votre espace" styleClass="form-subtitle"/>
+        </VBox>
+
+        <!-- Email field -->
+        <VBox spacing="6" style="-fx-padding: 0 0 18 0;">
+            <Label text="Adresse email" styleClass="field-label"/>
+            <HBox styleClass="input-container" alignment="CENTER_LEFT" spacing="10">
+                <Label text="✉" styleClass="input-icon"/>
+                <TextField fx:id="txtEmail" promptText="exemple@domaine.com"
+                           styleClass="auth-field" HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+
+        <!-- Password field -->
+        <VBox spacing="6" style="-fx-padding: 0 0 28 0;">
+            <Label text="Mot de passe" styleClass="field-label"/>
+            <HBox styleClass="input-container" alignment="CENTER_LEFT" spacing="10">
+                <Label text="🔒" styleClass="input-icon"/>
+                <PasswordField fx:id="txtPassword" promptText="••••••••"
+                               styleClass="auth-field" HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+
+        <!-- Submit button -->
+        <Button text="Se connecter →" onAction="#handleLogin"
+                prefWidth="Infinity" prefHeight="48"
+                styleClass="auth-btn-primary"
+                style="-fx-padding: 0 0 0 0;"/>
+
+        <!-- Divider -->
+        <HBox alignment="CENTER" spacing="12" style="-fx-padding: 22 0 22 0;">
+            <Separator HBox.hgrow="ALWAYS"/>
+            <Label text="ou" styleClass="divider-label"/>
+            <Separator HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+        <!-- Register link -->
+        <HBox alignment="CENTER" spacing="6">
+            <Label text="Pas encore de compte ?" styleClass="auth-link-text"/>
+            <Label text="S'inscrire maintenant" onMouseClicked="#handleGoToInscription"
+                   styleClass="auth-link-action"/>
+        </HBox>
+    </VBox>
+</HBox>

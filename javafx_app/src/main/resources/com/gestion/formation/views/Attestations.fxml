@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox stylesheets="@../css/apprenants.css" styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gestion.formation.controllers.AttestationsController">
+    <padding><Insets top="30" right="40" bottom="40" left="40"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <VBox VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS">
+            <Label text="Attestations" styleClass="page-title"/>
+            <Label fx:id="lblCount" text="0 attestation(s)" styleClass="page-subtitle"/>
+        </VBox>
+        <Button text="+ Nouvelle attestation" styleClass="btn-primary" onAction="#handleAjouterModal"/>
+    </HBox>
+
+    <Region prefHeight="25" />
+
+    <VBox styleClass="table-container" VBox.vgrow="ALWAYS">
+        <TableView fx:id="tableView" styleClass="custom-table" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colApprenant" text="APPRENANT">
+                    <cellValueFactory><PropertyValueFactory property="nomApprenant" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colFormation" text="FORMATION">
+                    <cellValueFactory><PropertyValueFactory property="titreFormation" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colDate" text="DATE ÉMISSION">
+                    <cellValueFactory><PropertyValueFactory property="dateEmission" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colStatut" text="STATUT">
+                    <cellValueFactory><PropertyValueFactory property="statut" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colActions" text="ACTIONS" sortable="false" />
+            </columns>
+            <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY" /></columnResizePolicy>
+        </TableView>
+    </VBox>
+</VBox>

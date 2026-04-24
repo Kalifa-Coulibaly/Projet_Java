@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox stylesheets="@../css/apprenants.css" styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gestion.formation.controllers.InscriptionsController">
+    <padding>
+        <Insets top="30" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <!-- Header Section -->
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <VBox VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS">
+            <Label text="Inscriptions" styleClass="page-title"/>
+            <Label fx:id="lblCount" text="0 inscription(s)" styleClass="page-subtitle"/>
+        </VBox>
+        <Button text="+ Nouvelle inscription" styleClass="btn-primary" onAction="#handleAjouterModal"/>
+    </HBox>
+
+    <Region prefHeight="25" /> <!-- Spacer -->
+
+    <!-- Table Section -->
+    <VBox styleClass="table-container" VBox.vgrow="ALWAYS">
+        <TableView fx:id="tableView" styleClass="custom-table" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colApprenant" text="APPRENANT" prefWidth="200">
+                    <cellValueFactory><PropertyValueFactory property="nomApprenant" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colFormation" text="FORMATION" prefWidth="250">
+                    <cellValueFactory><PropertyValueFactory property="titreFormation" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colDate" text="DATE" prefWidth="120">
+                    <cellValueFactory><PropertyValueFactory property="dateInscription" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colGroupe" text="GROUPE" prefWidth="120">
+                    <cellValueFactory><PropertyValueFactory property="nomGroupe" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colStatut" text="STATUT" prefWidth="130">
+                    <cellValueFactory><PropertyValueFactory property="statut" /></cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colActions" text="ACTIONS" prefWidth="100" sortable="false" />
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+            </columnResizePolicy>
+        </TableView>
+    </VBox>
+</VBox>

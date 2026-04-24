@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gestion.formation.controllers.DashboardController"
+      stylesheets="@../css/dashboard.css"
+      prefWidth="1280" prefHeight="800">
+
+    <!-- ══ TOP BAR bleue ══ -->
+    <HBox fx:id="topBar" styleClass="topbar-blue" alignment="CENTER_LEFT" prefHeight="56" minHeight="56" spacing="0">
+
+        <!-- Hamburger (3 lignes) -->
+        <Button fx:id="btnHamburger" onAction="#toggleMenu" styleClass="ham-btn">
+            <graphic>
+                <VBox spacing="5" alignment="CENTER">
+                    <Region styleClass="ham-bar"/>
+                    <Region styleClass="ham-bar"/>
+                    <Region styleClass="ham-bar"/>
+                </VBox>
+            </graphic>
+        </Button>
+
+        <!-- Logo + titre -->
+        <HBox alignment="CENTER_LEFT" spacing="10" style="-fx-padding: 0 0 0 4;">
+            <Label text="🎓" style="-fx-font-size: 20px;"/>
+            <Label text="Gestion Formation" styleClass="topbar-brand"/>
+        </HBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <!-- Administrateur + Avatar -->
+        <HBox alignment="CENTER" spacing="10" style="-fx-padding: 0 20 0 0;">
+            <Label text="Administrateur" styleClass="topbar-user-lbl"/>
+            <StackPane styleClass="avatar">
+                <Label text="A" styleClass="avatar-lbl"/>
+            </StackPane>
+        </HBox>
+    </HBox>
+
+    <!-- ══ BODY ══ -->
+    <HBox VBox.vgrow="ALWAYS">
+
+        <!-- SIDEBAR bleue -->
+        <VBox fx:id="sidebarPane" styleClass="sidebar-blue" prefWidth="200" minWidth="0" spacing="2">
+            <padding><Insets top="14" right="8" bottom="14" left="8"/></padding>
+
+            <Button text="Tableau de Bord" onAction="#showTableauDeBord" prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Apprenants"       onAction="#showApprenants"    prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Formateurs"       onAction="#showFormateurs"    prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Formations"       onAction="#showFormations"    prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Types Formation"  onAction="#showTypesFormations" prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Sessions"         onAction="#showSessions"      prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Groupes"          onAction="#showGroupes"       prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Séances"          onAction="#showSeances"       prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Planning"         onAction="#showPlanning"      prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Salles"           onAction="#showSalles"        prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Inscriptions"     onAction="#showInscriptions"  prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Paiements"        onAction="#showPaiements"     prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Présences"        onAction="#showPresences"     prefWidth="Infinity" styleClass="sb-btn"/>
+            <Button text="Attestations"     onAction="#showAttestations"  prefWidth="Infinity" styleClass="sb-btn"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+            <Separator styleClass="sb-sep"/>
+            <Button text="Se Déconnecter"   onAction="#handleLogout"      prefWidth="Infinity" styleClass="sb-logout"/>
+        </VBox>
+
+        <!-- CONTENT -->
+        <StackPane fx:id="contentPane" HBox.hgrow="ALWAYS" style="-fx-background-color: #f1f5f9;"/>
+    </HBox>
+
+</VBox>

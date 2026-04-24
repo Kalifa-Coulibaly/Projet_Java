@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox stylesheets="@../css/apprenants.css" styleClass="root-pane"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.gestion.formation.controllers.PresencesController">
+    <padding><Insets top="30" right="40" bottom="40" left="40"/></padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="16">
+        <VBox HBox.hgrow="ALWAYS">
+            <Label text="Pointage des Présences" styleClass="page-title"/>
+            <Label fx:id="lblCount" text="0 élève(s)" styleClass="page-subtitle"/>
+        </VBox>
+    </HBox>
+
+    <Region prefHeight="20"/>
+
+    <!-- Barre de filtrage : Session & Date & Recherche -->
+    <HBox spacing="25" alignment="CENTER_LEFT" style="-fx-background-color: white; -fx-padding: 20 25; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 15, 0, 0, 4);">
+        <VBox spacing="8">
+            <Label text="Recherche :" style="-fx-text-fill: #64748b; -fx-font-size: 13px; -fx-font-weight: bold;"/>
+            <TextField fx:id="txtSearch" promptText="Nom de l'élève..." prefWidth="250" style="-fx-background-color: #f8fafc; -fx-border-color: #e2e8f0; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 12; -fx-font-size: 13px;"/>
+        </VBox>
+        <VBox spacing="8">
+            <Label text="Session :" style="-fx-text-fill: #64748b; -fx-font-size: 13px; -fx-font-weight: bold;"/>
+            <ComboBox fx:id="cbSessionFilter" prefWidth="280" style="-fx-background-color: #f8fafc; -fx-border-color: #e2e8f0; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 4; -fx-font-size: 13px;"/>
+        </VBox>
+        <VBox spacing="8">
+            <Label text="Date du cours :" style="-fx-text-fill: #64748b; -fx-font-size: 13px; -fx-font-weight: bold;"/>
+            <DatePicker fx:id="dpDateFilter" prefWidth="180" style="-fx-background-color: #f8fafc; -fx-border-color: #e2e8f0; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 4; -fx-font-size: 13px;"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+    <Region prefHeight="20"/>
+
+    <!-- Liste des élèves -->
+    <ScrollPane VBox.vgrow="ALWAYS" fitToWidth="true"
+                style="-fx-background-color: transparent; -fx-background: transparent;">
+        <content>
+            <VBox fx:id="listPane" spacing="10"
+                  style="-fx-background-color: transparent;">
+                <padding><Insets top="2" right="2" bottom="2" left="2"/></padding>
+            </VBox>
+        </content>
+    </ScrollPane>
+</VBox>

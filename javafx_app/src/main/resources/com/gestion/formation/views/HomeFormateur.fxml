@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+
+<ScrollPane fitToWidth="true" stylesheets="@../css/apprenants.css"
+    xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.gestion.formation.controllers.HomeFormateurController"
+    style="-fx-background-color: #f1f5f9;">
+    <content>
+        <VBox spacing="30" style="-fx-background-color: #f1f5f9;">
+            <padding><Insets top="30" right="40" bottom="40" left="40"/></padding>
+
+            <!-- En-tête de bienvenue -->
+            <VBox spacing="4">
+                <Label fx:id="lblBienvenue" text="Bonjour, Formateur 👋" style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #1e293b;"/>
+                <Label text="Voici un aperçu de votre activité" style="-fx-font-size: 14px; -fx-text-fill: #64748b;"/>
+            </VBox>
+
+            <!-- Cartes statistiques -->
+            <HBox spacing="20">
+                <!-- Mes Sessions -->
+                <VBox HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 24; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 12, 0, 0, 4);" spacing="8">
+                    <Label text="📅  Mes Sessions" style="-fx-font-size: 13px; -fx-text-fill: #64748b; -fx-font-weight: bold;"/>
+                    <Label fx:id="lblMesSessions" text="0" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #2563eb;"/>
+                    <Label text="sessions assignées" style="-fx-font-size: 11px; -fx-text-fill: #94a3b8;"/>
+                </VBox>
+
+                <!-- Mes Séances -->
+                <VBox HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 24; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 12, 0, 0, 4);" spacing="8">
+                    <Label text="🕐  Mes Séances" style="-fx-font-size: 13px; -fx-text-fill: #64748b; -fx-font-weight: bold;"/>
+                    <Label fx:id="lblMesSeances" text="0" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #7c3aed;"/>
+                    <Label text="séances planifiées" style="-fx-font-size: 11px; -fx-text-fill: #94a3b8;"/>
+                </VBox>
+
+                <!-- Total Présences -->
+                <VBox HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 24; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 12, 0, 0, 4);" spacing="8">
+                    <Label text="✅  Présences enregistrées" style="-fx-font-size: 13px; -fx-text-fill: #64748b; -fx-font-weight: bold;"/>
+                    <Label fx:id="lblPresences" text="0" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #16a34a;"/>
+                    <Label text="apprenants présents" style="-fx-font-size: 11px; -fx-text-fill: #94a3b8;"/>
+                </VBox>
+
+                <!-- Apprenants inscrits -->
+                <VBox HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 24; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 12, 0, 0, 4);" spacing="8">
+                    <Label text="👨‍🎓  Apprenants inscrits" style="-fx-font-size: 13px; -fx-text-fill: #64748b; -fx-font-weight: bold;"/>
+                    <Label fx:id="lblApprenants" text="0" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #ea580c;"/>
+                    <Label text="dans mes sessions" style="-fx-font-size: 11px; -fx-text-fill: #94a3b8;"/>
+                </VBox>
+            </HBox>
+
+            <!-- Prochaines séances -->
+            <VBox style="-fx-background-color: white; -fx-background-radius: 14; -fx-padding: 24; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 12, 0, 0, 4);" spacing="14">
+                <Label text="📋  Mes prochaines séances" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #1e293b;"/>
+                <Separator/>
+                <VBox fx:id="vboxProchaines" spacing="10"/>
+            </VBox>
+
+        </VBox>
+    </content>
+</ScrollPane>
